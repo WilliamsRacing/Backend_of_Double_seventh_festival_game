@@ -1,0 +1,22 @@
+2025-08-25 22:55:04,262 - cdm - ERROR - unsupported metadata value DRV8701顶层.png; only US-ASCII encoded characters are supported
+2025-08-25 22:57:31,160 - cdm - ERROR - HTTPSConnectionPool(host='minio.0nline.tech', port=29000): Max retries exceeded with url: /7xi?location= (Caused by SSLError(SSLError(1, '[SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1000)')))
+2025-08-25 22:58:39,306 - cdm - INFO - fafdb2f5-0fc6-4e5d-b9f2-6b1e9f79f33e uploaded avatar/fafdb2f5-0fc6-4e5d-b9f2-6b1e9f79f33e.png
+2025-08-26 15:03:25,320 - cdm - INFO - f0f9256a-8c27-4a7c-9cd0-9ea5fbf37dd9 uploaded avatar/f0f9256a-8c27-4a7c-9cd0-9ea5fbf37dd9.HEIC
+2025-08-26 15:12:58,454 - cdm - INFO - f0f9256a-8c27-4a7c-9cd0-9ea5fbf37dd9 uploaded avatar/f0f9256a-8c27-4a7c-9cd0-9ea5fbf37dd9.png
+2025-08-26 20:48:48,745 - 7xi - INFO - ee47f1f5-a659-42cd-9db6-a1c8a61a18d8 uploaded question/9d29df34-c2f9-4f4c-b111-2710d799c120/ee47f1f5-a659-42cd-9db6-a1c8a61a18d8.png
+2025-08-26 22:12:32,514 - 7xi - INFO - 93848421-7679-44fa-8a65-2ae0affd7374 uploaded question/66c01802-5ee5-4628-9d1a-4d23e069ef3a/93848421-7679-44fa-8a65-2ae0affd7374.png
+2025-08-26 23:13:24,581 - 7xi - INFO - 93848421-7679-44fa-8a65-2ae0affd7374 uploaded question/66c01802-5ee5-4628-9d1a-4d23e069ef3a/93848421-7679-44fa-8a65-2ae0affd7374.png
+2025-08-26 23:17:56,307 - 7xi - INFO - 93848421-7679-44fa-8a65-2ae0affd7374 uploaded question/66c01802-5ee5-4628-9d1a-4d23e069ef3a/93848421-7679-44fa-8a65-2ae0affd7374.png
+2025-08-26 23:21:47,996 - 7xi - INFO - 56027012-5c03-4c32-b5fc-a9fd2cd3e951 uploaded question/66c01802-5ee5-4628-9d1a-4d23e069ef3a/56027012-5c03-4c32-b5fc-a9fd2cd3e951.png
+2025-08-26 23:22:10,081 - 7xi - INFO - 4d18a96e-2ff9-4be4-a1b7-4b7db00a39c6 uploaded question/66c01802-5ee5-4628-9d1a-4d23e069ef3a/4d18a96e-2ff9-4be4-a1b7-4b7db00a39c6.png
+2025-08-26 23:26:12,579 - 7xi - INFO - 93848421-7679-44fa-8a65-2ae0affd7374 uploaded question/66c01802-5ee5-4628-9d1a-4d23e069ef3a/93848421-7679-44fa-8a65-2ae0affd7374.png
+2025-08-26 23:27:55,721 - 7xi - INFO - 4d18a96e-2ff9-4be4-a1b7-4b7db00a39c6 uploaded question/66c01802-5ee5-4628-9d1a-4d23e069ef3a/4d18a96e-2ff9-4be4-a1b7-4b7db00a39c6.png
+2025-08-26 23:38:49,776 - 7xi - INFO - c461b2f8-677e-4074-b00c-8e48239a5955 uploaded question/66c01802-5ee5-4628-9d1a-4d23e069ef3a/c461b2f8-677e-4074-b00c-8e48239a5955.png
+2025-08-26 23:39:11,360 - 7xi - INFO - c461b2f8-677e-4074-b00c-8e48239a5955 uploaded question/66c01802-5ee5-4628-9d1a-4d23e069ef3a/c461b2f8-677e-4074-b00c-8e48239a5955.png
+2025-08-27 19:44:08,093 - 7xi - ERROR - HTTPConnectionPool(host='minio.0nline.tech', port=29000): Max retries exceeded with url: /7xi?location= (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000022AF87B92E0>, 'Connection to minio.0nline.tech timed out. (connect timeout=300)'))
+2025-08-27 19:47:03,857 - 7xi - ERROR - HTTPConnectionPool(host='minio.0nline.tech', port=29000): Max retries exceeded with url: /7xi?location= (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000211F16B2690>, 'Connection to minio.0nline.tech timed out. (connect timeout=300)'))
+2025-08-27 19:51:57,964 - 7xi - ERROR - HTTPConnectionPool(host='minio.0nline.tech', port=29000): Max retries exceeded with url: /7xi?location= (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x0000024D82E16630>, 'Connection to minio.0nline.tech timed out. (connect timeout=300)'))
+2025-08-27 19:55:32,059 - 7xi - ERROR - HTTPConnectionPool(host='minio.0nline.tech', port=29000): Max retries exceeded with url: /7xi?location= (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x00000220DEFF4FE0>: Failed to resolve 'minio.0nline.tech' ([Errno 11001] getaddrinfo failed)"))
+2025-08-27 19:58:45,029 - 7xi - ERROR - HTTPConnectionPool(host='minio.0nline.tech', port=29000): Max retries exceeded with url: /7xi?location= (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000220DEFF72F0>, 'Connection to minio.0nline.tech timed out. (connect timeout=300)'))
+2025-08-27 20:12:59,408 - 7xi - INFO - a6075f62-bbf7-4457-9060-a0799a93b8db uploaded avatar/a6075f62-bbf7-4457-9060-a0799a93b8db.png
+2025-08-27 20:28:08,405 - 7xi - INFO - ad7e4f71-33b1-42c5-a261-866b334c8593 uploaded question/fa7b23c0-081d-40fa-b337-ae88d499dffb/ad7e4f71-33b1-42c5-a261-866b334c8593.png
